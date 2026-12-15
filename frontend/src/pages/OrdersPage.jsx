@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom';
 
 import api from '../api/client';
 
-import {Container,PageHeader,Spinner,ErrorBox,EmptyState,StatusBadge} from '../components/ui';
+import {Container,PageHeader,Spinner,ErrorBox,EmptyState,StatusBadge} from '../src/components/ui';
 
 import { errMsg } from '../utils/api';
 import { formatDate, formatPrice } from '../utils/format';

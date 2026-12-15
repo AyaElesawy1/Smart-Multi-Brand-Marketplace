@@ -2,10 +2,10 @@ import React, { useEffect, useState } from 'react';
 import { Link, Navigate, useNavigate } from 'react-router-dom';
 
 import api from '../api/client';
-import { useAuth } from '../context/AuthContext';
+import { useAuth } from '../src/context/AuthContext';
 import { useStore } from '../context/StoreContext';
 
-import {Container,PageHeader,ErrorBox,btnPrimary,btnOutline,inputCls,labelCls} from '../components/ui';
+import {Container,PageHeader,ErrorBox,btnPrimary,btnOutline,inputCls,labelCls} from '../src/components/ui';
 
 import {errMsg,GOVERNORATES,isValidEgyptianPhone,sanitizePhoneInput} from '../utils/api';
 
