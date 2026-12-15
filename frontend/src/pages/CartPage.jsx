@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom';
 
 import { useStore } from '../context/StoreContext';
 
-import {Container,PageHeader,QuantityStepper,btnPrimary} from '../src/components/ui';
+import { Container, PageHeader, QuantityStepper, btnPrimary } from "../components/ui";
 
 import { errMsg } from '../utils/api';
 

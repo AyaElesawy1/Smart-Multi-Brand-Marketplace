@@ -2,7 +2,7 @@ import React, { useCallback, useEffect, useState } from 'react';
 import { Link, useLocation, useParams } from 'react-router-dom';
 import api from '../api/client';
 import { useStore } from '../context/StoreContext';
-import {Container,Spinner,ErrorBox,StatusBadge,btnOutline,btnPrimary} from '../src/components/ui';
+import { Container, Spinner, ErrorBox, StatusBadge, btnOutline, btnPrimary } from "../components/ui";
 import { errMsg, PAYMENT_LABELS } from '../utils/api';
 import { formatDate, formatPrice } from '../utils/format';
 
